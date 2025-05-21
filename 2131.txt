@@ -1,0 +1,14 @@
+винлайн
+##.ng-star-inserted.bet-line--1.bet-line > .ng-star-inserted.bet-line__coefs-wrapper > div.ng-star-inserted.odd-btn блоки для п1 и п2
+<input _ngcontent-txd-c144="" id="number-input" type="text" required="" placeholder="Ставка" class="ww-field__input--coupon ng-pristine ng-invalid ng-touched" maxlength="15"> поле ввода суммы ставки 
+<div _ngcontent-txd-c146="" class="ww-btn ww-btn--green ww-btn--medium"><div _ngcontent-txd-c146=""><div _ngcontent-txd-c146="" class="btn__rowOne ng-star-inserted">Заключить пари</div><!----><!----></div></div> кнопка заключить пари 
+
+леон
+<button type="button" class="sportline-group-market-runner_U7Dav sport-event-details-item__runner_bQQS2" data-test-el="sportline-runner" data-test-attr-locked="false" data-test-attr-selected="false" data-test-attr-live="true" data-test-attr-prematch="false"><span class="sportline-group-market-runner__coefficient_9PuFZ sportline-group-market-runner__coefficient--left_6fYB5" data-test-el="sportline-runner-name">1</span><span class="sportline-group-market-runner__coefficient_9PuFZ sportline-group-market-runner__coefficient--right_ThEZz" data-test-el="sportline-runner-price">1.72</span><!----></button> кнопка п1 и п2 
+<input type="tel" class="stake-input__value_8O3Ni" value="50"> блок ввода суммы ставки
+<button type="button" class="button_ZO4e4 button--full-width_D7IES button--uppercase_nu7Lo" role="button" data-test-el="bet-slip-button_summary" data-test-attr-mode="ready_to_place_bet"><!---->Заключить пари</button> кнопка заключить пари
+
+марафон 
+класс блока выбора п1 и п2 в скрине 
+<div data-v-4db9c0cc="" data-v-427516be="" class="betslip-content__choice__stake input-field-component" data-stake="21259585@{0}_Map_Result0.RN_H"><div data-v-4db9c0cc="" class="input-content"> <!----> <input data-v-4db9c0cc="" id="stake_21259585@{0}_Map_Result0.RN_H" name="stake_21259585@{0}_Map_Result0.RN_H" placeholder="Сумма:" type="text"> </div> <!----></div> это блок ввода суммы ставки
+<button data-v-4834f0d6="" class="betslip-controls__placebet">Заключить пари</button> кнопка заключить пари

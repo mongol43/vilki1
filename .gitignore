@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# SQLite databases
+*.sqlite3
+*.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Browser automation files
+*.log
+*.png
+geckodriver.log
+chromedriver.log
+
+# Excel and CSV files (optional, remove if you want to include these)
+# *.xlsx
+# *.csv
+
+# Temporary HTML files
+page_html.txt

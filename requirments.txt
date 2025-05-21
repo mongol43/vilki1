@@ -1,0 +1,6 @@
+fuzzywuzzy
+openpyxl
+requests
+python-Levenshtein
+python-dotenv
+selenium
